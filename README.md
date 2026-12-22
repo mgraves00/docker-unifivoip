@@ -1,3 +1,5 @@
+# No longer used or updated
+
 Docker build script for UniFi VoIP service.
 
 Once image is created start service by:
